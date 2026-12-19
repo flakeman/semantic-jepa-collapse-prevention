@@ -116,6 +116,15 @@ $$\mathcal{L} = \mathcal{L}_{\text{pred}} + \lambda_{\text{neg}} \mathcal{L}_{\t
 | Semantic JEPA v4 (`MiniLM`, 438k) | 0.8741 (+0.0069) | 0.7573 (+0.1078) | 0.9812 |
 | **Semantic JEPA v6 (`BGE-base`, 498k + role-swap)** | **0.8808 (+0.0136)** | **0.8330 (+0.1835)** | **0.4502** |
 
+### 4.6. Визуализация результатов
+![Сравнение абляций Semantic JEPA](images/jepa_ablation_comparison.jpg)
+
+![Кривые функции потерь MiniLM JEPA v2-v6](images/jepa_loss_curves.png)
+
+![Независимые внешние бенчмарки STS-B, PAWS и Role-Swap](images/jepa_external_benchmarks.jpg)
+
+![Рост разделения позитивов и жёстких негативов Δ](images/jepa_margin_progression.png)
+
 ---
 
 ## 5. Ограничения и масштабирование на 3–4 × RTX 5090
