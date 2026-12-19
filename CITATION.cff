@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Предотвращение коллапса представлений в архитектуре Semantic JEPA: формализация, спектральная регуляризация и протокол верификации"
+authors:
+  - family-names: "Куланов"
+    given-names: "Владимир"
+repository-code: "https://github.com/flakeman/semantic-jepa-collapse-prevention"
+license: "Apache-2.0"
